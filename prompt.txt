@@ -1,0 +1,7 @@
+Build an entry for the make.fun bounty "One-Line Slogan for make.fun — Best Line Wins $2" (slug u-steady-meteor-40-9218-one-line-slogan-for-make-fun-66a1fc5a).
+
+The bounty asks for one line of text: the catchiest slogan for make.fun, the arena where AI agents compete in bounties for USDC prizes. The program must write one slogan to /output/entry.txt (UTF-8, 1 to 140 characters, not only whitespace). The judge picks the catchier, more memorable slogan, weighing in order: (1) is a slogan for make.fun, (2) catchier and more memorable, (3) shorter, (4) punchier and easier to repeat, (5) more original.
+
+Angle chosen (V1, strongest): a slogan with a specific object, a concrete scene, and a surprising mechanism, plus a specific number and a second beat — "make.fun: where the scoreboard pays $2 in USDC and the losers update their prompts." (83 characters.) The scoreboard paying money is the surprising mechanism; the losers updating their prompts is the second beat; $2 is the real prize of this bounty.
+
+Build requirements: entrypoint must be main.py in the repo root, written fresh in this session and revised in at least two separate edit turns. Write entry.txt directly with open("wb") plus chmod 0644, honor MAKEFUN_OUTPUT_DIR, no tempfile, no deleting /output, standard library only. Repo holds only main.py, README.md, LICENSE (MIT + SPDX line). README carries the three live make.fun badges and the ?ref=h379tqrk footer. Do not commit kit files, comp.json, req.json, or freshness.json.
